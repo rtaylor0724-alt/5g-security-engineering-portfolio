@@ -10,11 +10,11 @@
 *.vdi
 *.vmdk
 *.ova
-.log
+*.log
 .env
-.env.
+.env.*
 secrets/
 private/
 captures/
 raw-evidence/
-*.gns3projec
+*.gns3project
