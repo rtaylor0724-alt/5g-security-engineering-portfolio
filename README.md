@@ -12,10 +12,11 @@ Telecommunications engineering team lead with 10+ years of wireless network expe
 | Network defense | RAN/core filtering, Suricata-to-Wazuh alerts, file integrity monitoring and vulnerability remediation | [Security operations](case-studies/02-security-operations.md) |
 | Resilient transport | OSPF/eBGP failover, latency-aware route steering, automatic WireGuard tunnel failover/failback | [Transport resilience](case-studies/03-transport-resilience.md) |
 | Edge infrastructure | Subscriber access to an NGINX Kubernetes service, persistent return routing and manual UPF recovery | [5G edge & Kubernetes](case-studies/04-edge-upf-kubernetes.md) |
+| 5G service resilience | Automatic PDU session recovery on central UPF, PFCP restoration, stable session anchoring and edge reselection | [Dual-UPF resilience](case-studies/05-dual-upf-resilience.md) |
 
 ## Architecture
 
-The diagram is a logical overview of the lab's verified workstreams, not a physical cabling diagram. The central and edge user-plane paths were tested in separate configurations.
+The diagram is a logical overview of the lab's verified workstreams, not a physical cabling diagram. The central and edge user-plane paths were tested in multiple configurations, including a controlled dual-UPF service outage and recovery.
 
 ```mermaid
 flowchart LR
